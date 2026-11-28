@@ -64,11 +64,13 @@ Sunday                   249 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Lua                      4 mins              ████████████████████████░   96.19 % 
-Bash                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
+Lua                      4 mins              ██████████████░░░░░░░░░░░   54.72 % 
+Other                    3 mins              ███████████░░░░░░░░░░░░░░   43.11 % 
+Bash                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
 
 🐱‍💻 Projects: 
-dotfiles                 4 mins              █████████████████████████   100.00 % 
+dotfiles                 4 mins              ██████████████░░░░░░░░░░░   56.89 % 
+Unknown Project          3 mins              ███████████░░░░░░░░░░░░░░   43.11 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -90,7 +92,7 @@ GDScript                 1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 00:24:51 UTC
+ Last Updated on 28/11/2026 22:43:24 UTC
 <!--END_SECTION:waka-->
 
 <!--h1 without bottom border-->
